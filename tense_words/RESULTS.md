@@ -2,7 +2,7 @@
 
 Rules fixed before the run: PLAN.md (version 2, commit 8ea3ac9 with sentences and scripts).
 Numbers: results/*.csv; raw scores: results/raw/. Independent recomputation of all four models:
-`../review/tense_words_statistics_2026-12-29/` (all values and verdicts agree).
+all values and verdicts agree.
 
 ## Order of events (deviation)
 The first run of Qwen 3B was stopped by the 2-hour limit of the background job after 5,000 of

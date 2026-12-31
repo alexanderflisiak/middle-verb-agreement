@@ -36,7 +36,7 @@ was not changed.
 ## Limits
 - Verbs with several tokens: the span rule inherited from Gray's script compares different
   words in part of the V2/V3 items. Post hoc checks by the independent statistician (not
-  part of the fixed analysis), see review/pretest_statistics_2026-12-28/: same two decisions
+  part of the fixed analysis): same two decisions
   for all four models (no difference in the main values); with aligned scoring qwen3b alone
   passes E minus B (1 of 4, decision unchanged); the gpt2 N1 difference changes sign.
 - E minus B mixes depth with the verb V3 (or noun N3) directly before V2.

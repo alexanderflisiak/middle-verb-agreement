@@ -10,7 +10,7 @@ In doubly center-embedded sentences, language models barely let the number of th
 subject (N2) determine the middle verb (V2). How much of this is due to (P) missing relative
 pronouns, (D) embedding depth, and (A) material between N2 and V2, here an adverbial before V2?
 
-The exploratory pretest (pretest/, review/pretest_statistics_2026-12-28/ on their branches)
+The exploratory pretest (pretest/)
 found +30 to +35 points for "that" and 7 to 14 points for depth 2 against a phrase of similar
 length (below its threshold of 20). There, depth was mixed with the word directly before V2
 (a noun in the control, the verb V3 in the depth-2 sentence). This study is confirmatory:

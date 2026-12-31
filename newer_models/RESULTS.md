@@ -2,8 +2,8 @@
 
 Rules fixed before the run: PLAN.md. **The run itself was decided after the main study.** Numbers:
 results/*.csv; raw scores: results/raw/ (Gemma without `<bos>`: results/raw_nobos/).
-Independently recomputed from the raw scores, without model runs:
-../review/newer_models_statistics_2026-12-29/ (all numbers agree; check_stack.py and the token
+Independently recomputed from the raw scores, without model runs
+(all numbers agree; check_stack.py and the token
 statements were not checked).
 
 ## Gates

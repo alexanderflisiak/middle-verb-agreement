@@ -1,4 +1,4 @@
-"""Write tables/*.tex from the committed result files. Usage (in draft/): python3 make_tables.py"""
+"""Write tables/*.tex from the committed result files. Usage (in analysis/): python3 make_tables.py"""
 import sys
 
 import numpy as np

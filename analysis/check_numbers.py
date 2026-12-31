@@ -1,4 +1,4 @@
-"""Recompute the ranges stated in the text from the result files. Usage (in draft/): python3 check_numbers.py"""
+"""Recompute the ranges stated in the text from the result files. Usage (in analysis/): python3 check_numbers.py"""
 import pandas as pd
 
 c = pd.read_csv("../mainstudy/results/cells.csv").pivot(index="model", columns="cell", values="effect")

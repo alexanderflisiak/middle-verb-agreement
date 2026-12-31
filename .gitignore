@@ -1,0 +1,3 @@
+__pycache__/
+figures/*.pdf
+mainstudy/models_cache/

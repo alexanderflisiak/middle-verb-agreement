@@ -9,7 +9,7 @@ N1 ("is" or "are"), as in `score_aligned.py`, not always "is". The sentence file
 ## Questions
 The cost of the second level D (phrase control minus object relative, at V2) was 7 to 16 points
 in the pretest and 16 to 38 in the main study, same four models, no adverbial
-(`../review/pretest_vs_mainstudy/`). Words and the tense of V3 changed together.
+Words and the tense of V3 changed together.
 1. **Primary:** does D on the main-study words hold when V3 is present tense?
 2. Descriptive: how does the gap split between tense and words?
 

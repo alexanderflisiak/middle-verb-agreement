@@ -199,8 +199,8 @@ fig5 <- ggplot(d, aes(step, effect, group = model)) +
 save("fig5_third_noun", fig5, 3.6)
 
 ## Figure 6 (exploratory): weight of the first and of the middle noun at V2
-# Values written by ../draft/make_tables.py from the raw scores.
-n <- read("draft/tables/nouns.csv")
+# Values written by ../analysis/make_tables.py from the raw scores.
+n <- read("analysis/tables/nouns.csv")
 STRUCT <- c(none = "No third noun", pp = "Phrase", orc = "Object relative")
 ADVL <- c(l = "With adverbial", s = "Without adverbial")
 n <- n[n$noun %in% 1:2 & grepl("^V2_(none|pp|orc)_1_[sl]$", n$cell) & !(n$model %in% FAILS), ]

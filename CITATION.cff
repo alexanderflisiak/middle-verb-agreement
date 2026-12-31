@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper."
+title: "A Second Object Relative Weakens Subject–Verb Agreement at the Middle Verb in Language Models"
+authors:
+  - family-names: Flisiak
+    given-names: Alexander H.
+date-released: 2026-12-31
+repository-code: "https://github.com/alexanderflisiak/middle-verb-agreement"
+license: MIT

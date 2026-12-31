@@ -1,7 +1,7 @@
 # Main study results (2026-12-29)
 
 Rules fixed before the run: PLAN.md (version 3). Numbers: results/*.csv; raw scores: results/raw/.
-Independently recomputed: ../review/mainstudy_results_statistics_2026-12-29/ (cells, the 32
+Independently recomputed (cells, the 32
 primary estimates and intervals, verdicts, gates and the four statements across models agree; the
 statements stay the same without SmolLM3, with Qwen 3B added, or with all eight models).
 
