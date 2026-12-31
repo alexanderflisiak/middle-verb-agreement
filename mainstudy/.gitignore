@@ -1,0 +1,4 @@
+models_cache/
+results/raw/part_*
+__pycache__/
+.claude/

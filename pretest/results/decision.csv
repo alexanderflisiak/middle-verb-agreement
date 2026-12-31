@@ -1,0 +1,5 @@
+model,gate_C,gate_D,gate,V3_B,B_minus_A,BA_lo,BA_hi,Q1,E_minus_B,EB_lo,EB_hi,Q2_interpretable,Q2,N1_B_minus_A,N1_lo,N1_hi
+gpt2,98.6,99.8,True,88.7,35.2,31.7,38.8,True,6.9,2.9,10.9,True,False,-16.2,-19.8,-12.7
+pythia410,87.2,97.3,True,59.6,30.5,26.3,34.8,True,11.7,7.4,16.0,True,False,25.8,21.7,30.0
+qwen1.5b,90.6,98.1,True,77.5,33.6,29.6,37.6,True,14.5,10.9,18.2,True,False,1.0,-3.0,5.1
+qwen3b,80.8,97.9,True,72.1,24.1,20.1,28.0,True,16.1,12.2,20.0,True,False,15.7,11.9,19.8

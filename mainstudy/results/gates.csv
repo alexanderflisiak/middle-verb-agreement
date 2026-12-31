@@ -1,0 +1,9 @@
+model,gate,gate_with_v3
+gpt2,True,True
+pythia410,True,True
+olmo1b,False,False
+qwen1.5b,True,True
+gpt2xl,True,True
+pythia2.8b,True,True
+smollm3,True,True
+qwen3b,False,False

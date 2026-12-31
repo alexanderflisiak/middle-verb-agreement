@@ -1,0 +1,5 @@
+model,max_cell_diff,cells_over_2,item_agreement
+gpt2,2.33,1,96.70
+pythia410,4.23,7,95.80
+qwen1.5b,1.57,0,98.88
+qwen3b,1.61,0,98.98

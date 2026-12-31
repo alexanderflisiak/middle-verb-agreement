@@ -1,0 +1,9 @@
+model,contrast,primary,estimate,lo95,hi95,lo90,hi90,passes_gate,verdict
+gemma4,P,True,1.1,-0.46,2.66,-0.2,2.4,False,open
+gemma4,D,True,-0.4,-2.19,1.39,-1.89,1.09,False,open
+gemma4,A,True,1.8,-0.53,4.13,-0.15,3.75,False,open
+gemma4,PxD,True,-0.6,-2.84,1.64,-2.47,1.27,False,open
+gemma4,A_no_N3,False,-12.4,-17.45,-7.35,-16.62,-8.18,False,"effect (secondary, interval only)"
+gemma4,ORC_minus_SRC,False,-1.1,-2.52,0.32,-2.29,0.09,False,open
+gemma4,D_without_that,False,0.2,-2.0,2.4,-1.64,2.04,False,open
+gemma4,outer_minus_inner,False,-0.8,-2.33,0.73,-2.08,0.48,False,open

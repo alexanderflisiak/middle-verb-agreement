@@ -1,0 +1,4 @@
+model,gate,gate_with_v3
+olmicro,True,True
+qwen3.5,False,False
+gemma4,True,True

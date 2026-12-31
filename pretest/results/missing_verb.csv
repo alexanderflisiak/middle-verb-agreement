@@ -1,0 +1,13 @@
+model,condition,share_is_are
+gpt2,A,0.999
+gpt2,B,0.999
+gpt2,D,0.997
+pythia410,A,0.997
+pythia410,B,0.999
+pythia410,D,0.998
+qwen1.5b,A,0.998
+qwen1.5b,B,0.999
+qwen1.5b,D,0.992
+qwen3b,A,0.997
+qwen3b,B,0.999
+qwen3b,D,0.994

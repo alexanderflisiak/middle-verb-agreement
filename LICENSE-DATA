@@ -1,0 +1,15 @@
+Data and text license
+
+Copyright (c) 2026 Alexander H. Flisiak
+
+The sentences, raw scores, result tables and the text files (plans, results,
+README) are licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode
+
+Sentences in pretest/ and tense_words/ that come from CE-Agree are by D. M. Gray,
+CC BY 4.0: https://github.com/dmgray2/agreement-interference
+The model scores were computed for this study; the models themselves are not
+included and keep their own licenses.
+
+The code is licensed separately, see LICENSE. The paper (paper.pdf) is not covered by either license;
+all rights remain with the author.

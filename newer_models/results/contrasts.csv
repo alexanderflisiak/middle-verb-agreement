@@ -1,0 +1,25 @@
+model,contrast,primary,estimate,lo95,hi95,lo90,hi90,passes_gate,verdict
+olmicro,P,True,20.72,18.99,22.46,19.27,22.18,True,effect
+olmicro,D,True,-39.0,-43.24,-34.76,-42.54,-35.46,True,effect
+olmicro,A,True,8.6,4.43,12.77,5.11,12.09,True,no effect of 15 or more
+olmicro,PxD,True,-6.7,-12.43,-0.97,-11.49,-1.91,True,no effect of 15 or more
+olmicro,A_no_N3,False,0.2,-1.78,2.18,-1.45,1.85,True,no effect of 15 or more
+olmicro,ORC_minus_SRC,False,-36.1,-41.12,-31.08,-40.29,-31.91,True,"effect (secondary, interval only)"
+olmicro,D_without_that,False,-32.3,-36.03,-28.57,-35.42,-29.18,True,"effect (secondary, interval only)"
+olmicro,outer_minus_inner,False,-23.1,-26.06,-20.14,-25.57,-20.63,True,"effect (secondary, interval only)"
+qwen3.5,P,True,19.9,18.14,21.66,18.43,21.37,False,effect
+qwen3.5,D,True,-46.1,-49.77,-42.43,-49.16,-43.04,False,effect
+qwen3.5,A,True,-5.1,-9.54,-0.66,-8.81,-1.39,False,no effect of 15 or more
+qwen3.5,PxD,True,-4.6,-9.12,-0.08,-8.37,-0.83,False,no effect of 15 or more
+qwen3.5,A_no_N3,False,-4.2,-7.32,-1.08,-6.8,-1.6,False,no effect of 15 or more
+qwen3.5,ORC_minus_SRC,False,-28.6,-32.82,-24.38,-32.13,-25.07,False,"effect (secondary, interval only)"
+qwen3.5,D_without_that,False,-41.5,-45.46,-37.54,-44.81,-38.19,False,"effect (secondary, interval only)"
+qwen3.5,outer_minus_inner,False,-21.1,-24.35,-17.85,-23.81,-18.39,False,"effect (secondary, interval only)"
+gemma4,P,True,11.1,9.25,12.95,9.55,12.65,True,effect
+gemma4,D,True,-6.0,-9.11,-2.89,-8.59,-3.41,True,no effect of 15 or more
+gemma4,A,True,-3.2,-6.84,0.44,-6.24,-0.16,True,no effect of 15 or more
+gemma4,PxD,True,18.0,13.6,22.4,14.32,21.68,True,effect
+gemma4,A_no_N3,False,-5.2,-8.88,-1.52,-8.28,-2.12,True,no effect of 15 or more
+gemma4,ORC_minus_SRC,False,-15.2,-18.58,-11.82,-18.02,-12.38,True,"effect (secondary, interval only)"
+gemma4,D_without_that,False,-24.0,-27.75,-20.25,-27.13,-20.87,True,"effect (secondary, interval only)"
+gemma4,outer_minus_inner,False,-26.6,-30.3,-22.9,-29.69,-23.51,True,"effect (secondary, interval only)"
