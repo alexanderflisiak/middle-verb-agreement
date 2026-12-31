@@ -18,12 +18,13 @@ scale from 0 (ignored) to 100 (always followed). In these six models, with relat
 adverbial, a second object relative clause lowers the control of the verb's own subject by 17 to 38
 points compared with a prepositional phrase that holds the same noun. With this clause the verb
 follows the first noun of the sentence (57 to 70) more than its own subject (14 to 32; exploratory).
-A second subject relative clause costs less: 9 to 16 points in four of the six models and none in
-the other two (post hoc). Relative pronouns raise control by 14 to 26 points. In an added run on
-three newer models, two of which pass the checks, the results on pronouns and adverbial held, the
-cost of the object relative was not settled (39 and 6 points), and the first noun again outweighed
-the subject. The material is one English sentence frame; we have no human data and do not know which
-mechanism is responsible.
+In log-probability differences the second clause mainly lowers the subject's weight; the first
+noun's weight grows clearly in only two of the six models (post hoc). A second subject relative
+clause costs less: 9 to 16 points in four of the six models and none in the other two (post hoc).
+Relative pronouns raise control by 14 to 26 points. In an added run on three newer models, two of
+which pass the checks, the results on pronouns and adverbial held, the cost of the object relative
+was not settled (39 and 6 points), and the first noun again outweighed the subject. The material is
+one English sentence frame; we have no human data and do not know which mechanism is responsible.
 
 ## Main result
 
@@ -81,7 +82,7 @@ item file of Gray (2026); see `pretest/analyze_pretest.py`.
 | Figure 3 | `figures/fig6_nouns.pdf` |
 | Figure 4 | `figures/fig4_tense.pdf` |
 | Figure A1 | `figures/fig5_third_noun.pdf` |
-| Tables 2, 3 and A1–A11 | `analysis/tables/`, written by `analysis/make_tables.py` |
+| Tables 2, 3 and A1–A12 | `analysis/tables/`, written by `analysis/make_tables.py` |
 
 `figures/fig1_design.pdf` is drawn by the script but is not part of the paper.
 

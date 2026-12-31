@@ -222,6 +222,21 @@ write("src", "lcc", "Model & subject rel. $-$ phrase & object rel. $-$ subject r
 write("split", "lrrrcc",
       r"Model & N2 & N1 & N1$+$N2 & N2, N1$=$N2 & N2, N1$\neq$N2", rows_split)
 
+# the two steps on the log-probability scale (difference of lp_pl - lp_sg), with adverbial
+rows = []
+for m in PASS + sorted(FAIL, key=list(MODELS).index):
+    vals = []
+    for new, old in (("V2_pp_1_l", "V2_none_1_l"), ("V2_orc_1_l", "V2_pp_1_l")):
+        for noun in (2, 1):
+            a, ua = eff(m, new, noun, key="lo")
+            b, ub = eff(m, old, noun, key="lo")
+            vals.append(ci(a - b, ua - ub, 1))
+            say(f"log scale {new} - {old} N{noun} {m}", [a - b])
+    rows.append([name(m)] + vals)
+write("logscale", "lcccc",
+      r" & \multicolumn{2}{c}{third noun in a phrase} & \multicolumn{2}{c}{second object relative} \\"
+      + "\nModel & N2 & N1 & N2 & N1", rows)
+
 # verb plus copula scoring (aligned) for D with adverbial, on the follow-up's raw scores
 for m in ms:
     raw = pd.read_csv(f"{T}raw/{m}.csv.gz")
